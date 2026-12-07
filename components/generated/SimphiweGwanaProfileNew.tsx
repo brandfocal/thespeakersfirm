@@ -144,13 +144,6 @@ const ENGAGEMENT_FORMATS = [
 
 const TESTIMONIALS_DATA = [
   {
-    id: "maurine-letsai",
-    quote: "Listening to the SAFM reading of The Invisible People by Phuthuma Nhleko was a deeply moving experience for me. It was my first time listening to the segment, and I was immediately captivated by the exceptional way in which the reader, Simphiwe Gwana, brought the book to life. Simphiwe did far more than simply read the author’s words—he embodied the story. Through the emotion, rhythm and vibration of his voice, he expressed the heart and intention of the author with remarkable sensitivity. His dramatic interpretation created such powerful visualisation that I could see the characters, feel their emotions and understand the meaning behind the written words. Simphiwe Gwana possesses the rare gift of transforming written words into a living experience and giving both the author and the characters an authentic voice. He does not merely read a book—he awakens it, allowing the listener to see with the imagination, feel with the heart and connect deeply with the author’s message.",
-    name: "Ms Maurine Letsai",
-    role: "Broadcasting Reviewer & Listener",
-    context: "SAfm Reading of 'The Invisible People' by Phuthuma Nhleko"
-  },
-  {
     id: "jerry-dlepu",
     quote: "To the reader, thank you for doing such a magnificent job. Your voice, expression, emotion, and interpretation of the words made the story come alive in a way that exceeded my expectations. You captured the heart and message of the book beautifully, and I could not have asked for a better reading. I believe the reading was not only entertaining, but also educational. Most importantly, it allowed the message and lessons within the book to reach a much wider audience—people who may never have had the opportunity to pick up the book themselves. As an author, there is no greater reward than knowing that your work is being heard, appreciated, and making an impact. Thank you for helping my words travel further than the pages of my book. I deeply appreciate it.",
     name: "Jerry Dlepu",
@@ -307,7 +300,7 @@ export const AboutTeamSection = () => {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-8">
             {TESTIMONIALS_DATA.map((t, idx) => (
               <motion.article
                 key={t.id}
