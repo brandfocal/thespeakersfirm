@@ -379,7 +379,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function SpeakerPage({ params }: PageProps) {
   const { trackId, speakerId } = await params;
 
-  if (speakerId === "hulisani-ravele" || speakerId.includes("hulisani")) {
+  if (
+    speakerId === "hulisani-ravele" ||
+    speakerId.includes("hulisani") ||
+    speakerId === "phumzile-mlambo-ngcuka" ||
+    speakerId.includes("phumzile") ||
+    speakerId.includes("mlambo-ngcuka")
+  ) {
     notFound();
   }
 
