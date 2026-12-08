@@ -2593,34 +2593,6 @@ export const ALL_SPEAKERS: UnifiedSpeaker[] = [
     ]
   },
   {
-    "id": "phumzile-mlambo-ngcuka",
-    "aliases": [],
-    "name": "Dr. Phumzile Mlambo-Ngcuka",
-    "role": "Former Deputy President of South Africa & United Nations Under-Secretary-General",
-    "designation": "Former Deputy President of South Africa & United Nations Under-Secretary-General",
-    "image": "/highlighted_faculty/Dr-Phumzile-Mlambo-Ngcuka.jpg",
-    "trackId": "leadership-strategy-and-executive-performance",
-    "path": "/tracks/leadership-governance-and-risk-intelligence/phumzile-mlambo-ngcuka",
-    "category": [
-      "governance",
-      "inspirational-keynote-speakers",
-      "leadership-governance-and-risk-intelligence",
-      "leadership-strategy-and-executive-performance"
-    ],
-    "topics": [
-      "Board Effectiveness & Dynamics",
-      "Ethical Corporate Stewardship",
-      "Executive Accountability",
-      "Leadership",
-      "Governance",
-      "Resilience",
-      "Legacy",
-      "Courageous Leadership & Decision Making",
-      "Driving Organisational Performance",
-      "Leading Through Institutional Complexity"
-    ]
-  },
-  {
     "id": "pitika-ntuli",
     "aliases": [
       "prof-pitika-ntuli"

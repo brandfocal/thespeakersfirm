@@ -8,7 +8,6 @@ export const dynamic = "force-dynamic";
 import { SpeakerProfileTemplate } from "@/components/generated/SpeakerProfileTemplate";
 import { ProfileAdditionalSections, ProfileAdditionalMediaSections } from "@/components/generated/ProfileAdditionalSectionsOthers";
 import { AboutTeamSection } from "@/components/generated/BonangMohaleProfileNew";
-import { AboutTeamSection as PhumzileProfile } from "@/components/generated/DrPhumzileMlamboNgcukaProfileNew";
 import { AboutTeamSection as ClementProfile } from "@/components/generated/ClementManyathelaProfileNew";
 import { AboutTeamSection as SizweProfile } from "@/components/generated/SizweMpofuWalshProfileNew";
 import { AboutTeamSection as NoziphoProfile } from "@/components/generated/NoziphoTshabalalaProfileNew";
@@ -841,10 +840,6 @@ export default async function SpeakerPage({ params }: PageProps) {
 
   if (speakerId === "bonang-mohale" || speakerId === "bonang-mohale-duplicate") {
     return <AboutTeamSection />;
-  }
-
-  if (speakerId === "phumzile-mlambo-ngcuka") {
-    return <PhumzileProfile />;
   }
 
   if (speakerId === "clement-manyathela") {

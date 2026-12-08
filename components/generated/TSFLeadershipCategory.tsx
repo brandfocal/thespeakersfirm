@@ -57,13 +57,6 @@ const speakers: Speaker[] = [{
   topics: ['Courageous Leadership & Decision Making', 'Leading Through Institutional Complexity'],
   path: '/tracks/leadership-governance-and-risk-intelligence/eric-mafuna'
 }, {
-  id: 'phumzile-mlambo-ngcuka',
-  name: 'Dr. Phumzile Mlambo-Ngcuka',
-  role: 'Global Stateswoman, Former UN Under-Secretary-General & Deputy President',
-  image: '/speaker_thumbnails/Phumzile-Mlambo-Ngcuka-The-Speakers-Firm.jpg',
-  topics: ['Courageous Leadership & Decision Making', 'Driving Organisational Performance', 'Leading Through Institutional Complexity'],
-  path: '/tracks/leadership-governance-and-risk-intelligence/phumzile-mlambo-ngcuka'
-}, {
   id: 'bonang-mohale',
   name: 'Prof. Bonang Mohale',
   role: 'Corporate Statesman, Business Leader & Author',

@@ -242,7 +242,7 @@ export const CATEGORY_SPEAKERS_MAP: Record<string, string[]> = {
   ],
   "governance": [
     "thuli-madonsela-keynote", "bonang-mohale", "nyimpini-mabunda", "dudu-msomi", "buyani-zwane",
-    "phumzile-mlambo-ngcuka", "nene-molefi", "john-kani", "dr-john-kani", "dr-john-kani-ois-obe", "siphiwe-moyo",
+    "nene-molefi", "john-kani", "dr-john-kani", "dr-john-kani-ois-obe", "siphiwe-moyo",
     "eunice-cross", "lerato-sithole", "mazwe-majola", "maanda-tshifularo", "femi-adebanji",
     "sthembiso-phakathi", "maureen-tong", "dr-maureen-tong", "david-molapo", "abner-mariri", "pumela-salela", "zingisa-motloba"
   ],

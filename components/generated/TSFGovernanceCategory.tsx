@@ -50,13 +50,6 @@ const speakers: Speaker[] = [{
   topics: ['Board Effectiveness & Dynamics', 'Ethical Corporate Stewardship', 'Executive Accountability', 'Institutional Sustainability & Compliance'],
   path: '/tracks/leadership-governance-and-risk-intelligence/lerato-sithole'
 }, {
-  id: 'phumzile-mlambo-ngcuka',
-  name: 'Dr. Phumzile Mlambo-Ngcuka',
-  role: 'Global Stateswoman, Former UN Under-Secretary-General & Deputy President',
-  image: '/speaker_thumbnails/Phumzile-Mlambo-Ngcuka-The-Speakers-Firm.jpg',
-  topics: ['Board Effectiveness & Dynamics', 'Ethical Corporate Stewardship', 'Executive Accountability'],
-  path: '/tracks/leadership-governance-and-risk-intelligence/phumzile-mlambo-ngcuka'
-}, {
   id: 'bonang-mohale',
   name: 'Prof. Bonang Mohale',
   role: 'Corporate Statesman, Business Leader & Author',

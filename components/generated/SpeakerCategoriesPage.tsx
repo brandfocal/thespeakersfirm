@@ -20,7 +20,7 @@ const categories: Category[] = [{
   number: '01',
   name: 'Keynote and Motivational Speakers',
   description: 'Influential global voices, accomplished leaders, inspiring change-makers and exceptional storytellers who challenge conventional thinking, energise audiences and turn inspiration into meaningful action.',
-  seed: '/speaker_thumbnails/Phumzile-Mlambo-Ngcuka-The-Speakers-Firm.jpg',
+  seed: '/speaker_thumbnails/Mzamo-Masito-The-Speakers-Firm.jpg',
   path: '/find-a-speaker/inspirational-keynote-speakers'
 }, {
   number: '02',
@@ -211,7 +211,7 @@ export function SpeakerCategoriesPage() {
       {/* Redesigned Hero using the default elements requested */}
       <section id="top" className="relative min-h-screen w-full overflow-hidden pt-20 pb-28 md:pt-24 lg:pb-44 bg-[#000000]">
         <div className="absolute inset-0 z-0 bg-[#111111]" aria-hidden="true">
-          <img src="/hero_backgrounds/dr-phumzile-mlambo-ngcuka2.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-center opacity-30" />
+          <img src="/speakers/Mzamo Masito/Mzamo-Masito-The-Speakers-Firm-7.jpg" alt="" className="absolute inset-0 h-full w-full object-cover object-center opacity-30" />
           <div className="absolute inset-0 bg-gradient-to-b from-[#000000]/60 via-[#000000]/30 to-[#000000]/85" aria-hidden="true" />
         </div>
         <VerticalBorderLines isDark={true} />

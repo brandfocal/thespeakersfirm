@@ -97,11 +97,6 @@ const HERO_SLIDES = [{
   alt: 'Professor Bonang Mohale',
   position: 'object-center'
 }, {
-  id: 'dr-phumzile-mlambo-ngcuka2',
-  image: '/hero_backgrounds/dr-phumzile-mlambo-ngcuka2.jpg',
-  alt: 'Dr. Phumzile Mlambo-Ngcuka',
-  position: 'object-center'
-}, {
   id: 'john-sanei',
   image: '/speakers/John Sanei/John-Sanei-The-Speakers-Firm-6.jpg',
   mobileImage: '/hero_backgrounds/John-Sanei-mobile.jpg',
@@ -138,17 +133,6 @@ const FEATURED_SPEAKERS_RAW: Array<{
   bio: React.ReactNode;
   trackId?: string;
 }> = [{
-  id: 'phumzile-mlambo-ngcuka',
-  name: 'Dr. Phumzile Mlambo-Ngcuka',
-  category: ['Leadership', 'Governance'],
-  image: '/speakers/Governance/Phumzile-Mlambo-Ngcuka-The-Speakers-Firm.jpg',
-  alt: 'Dr. Phumzile Mlambo-Ngcuka',
-  quote: 'Education and equality are the cornerstones of progress.',
-  youtubeId: 'qp0HIF3SfI4',
-  topics: [],
-  tint: 'rgba(227, 14, 4, 0.22)',
-  bio: <span>Global Stateswoman, Former UN Under-Secretary-General & Deputy President</span>
-}, {
   id: 'bonang-mohale',
   name: 'Prof. Bonang Mohale',
   category: ['Governance', 'Keynote', 'Motivation'],
@@ -2177,30 +2161,6 @@ const ROUNDTABLE_INVITES = [
 ];
 
 export const FACULTY = [{
-  id: 'phumzile-mlambo-ngcuka',
-  name: 'Dr. Phumzile Mlambo-Ngcuka',
-  designation: 'Global Stateswoman',
-  role: 'Former Deputy President of South Africa & United Nations Under-Secretary-General',
-  image: '/highlighted_faculty/Dr-Phumzile-Mlambo-Ngcuka.jpg',
-  trackId: 'leadership-strategy-and-executive-performance',
-  tags: [{
-    id: 'sustainable-development',
-    label: 'Sustainable Development'
-  }, {
-    id: 'gender-equality',
-    label: 'Gender Equality'
-  }, {
-    id: 'public-policy',
-    label: 'Public Policy'
-  }, {
-    id: 'global-education',
-    label: 'Global Education'
-  }],
-  snippet: 'Championing sustainable development and gender equity at the highest levels of global governance.',
-  spanClassName: 'col-span-12 md:col-span-7',
-  wipeDelay: 0,
-  entryDelay: 0
-}, {
   id: 'bonang-mohale',
   name: 'Prof. Bonang Mohale',
   designation: 'Corporate Statesman',
